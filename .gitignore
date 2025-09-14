@@ -1,0 +1,18 @@
+# Node
+node_modules/
+.env
+*.log
+npm-debug.log*
+dist/
+build/
+certs/*.pem
+certs/*.key
+certs/*.crt
+.vscode/
+.DS_Store
+*.tgz
+coverage/
+
+# Ignore local certificates and secrets
+certs/
+!certs/README.md
